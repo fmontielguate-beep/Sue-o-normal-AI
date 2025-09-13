@@ -1,0 +1,5 @@
+{
+  "name": "Curso Interactivo de Trastornos del Sueño en Pediatría",
+  "description": "Una aplicación web interactiva para residentes de pediatría, basada en el artículo 'Fifteen-minute consultation on problems in the healthy child: sleep', para aprender sobre el diagnóstico y manejo de los problemas de sueño en niños.",
+  "requestFramePermissions": []
+}
